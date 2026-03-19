@@ -1,0 +1,33 @@
+artifact_path: mlflow-artifacts:/1/models/m-3a1430141cd54f93927d48343b248524/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.10.1
+model_id: m-3a1430141cd54f93927d48343b248524
+model_size_bytes: 34457173
+model_uuid: m-3a1430141cd54f93927d48343b248524
+prompts: null
+run_id: 053a194afa494b6ab48b45e5c151d32b
+signature:
+  inputs: '[{"type": "double", "name": "frete_total", "required": true}, {"type":
+    "double", "name": "valor_total", "required": true}, {"type": "double", "name":
+    "proporcao_frete", "required": true}, {"type": "long", "name": "frequencia", "required":
+    true}, {"type": "string", "name": "estado", "required": true}, {"type": "string",
+    "name": "cidade_reduzida", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-03-19 10:38:51.930033'

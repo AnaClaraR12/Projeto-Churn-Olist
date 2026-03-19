@@ -1,0 +1,5 @@
+{
+  "accuracy_score-2_X_test_eng": "accuracy_score(y_true=y_test, y_pred=y_predict)",
+  "accuracy_score-3_df_oot_eng": "accuracy_score(y_true=<Series>, y_pred=oot_predict)",
+  "accuracy_score_X_train_eng": "accuracy_score(y_true=y_train, y_pred=y_predict)"
+}
